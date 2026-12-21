@@ -1,0 +1,13 @@
+MOV A, 7
+MOV B, 10
+
+SUB A, B
+
+MOV C, A
+
+MOV A, 0x5
+MOV B, 0x2
+
+SUB A, B
+
+MOV C, A
