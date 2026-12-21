@@ -1,0 +1,13 @@
+MOV A, 5
+MOV B, 8
+
+ADD A, B
+
+MOV C, A
+
+MOV A, 0xB
+MOV B, 0x2
+
+ADD A, B
+
+MOV C, A
