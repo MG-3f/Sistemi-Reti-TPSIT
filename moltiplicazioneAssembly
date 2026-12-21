@@ -1,0 +1,10 @@
+
+MOV B, 50
+MOV C, 30
+ADD B, C
+
+MOV D, 10
+MOV A, 2
+MUL D
+
+SUB B, A
